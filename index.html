@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Bảo Minh - Portfolio</title>
+  
+  <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Sans-serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-light"> <!-- Starts with default light theme -->
+
+  <!-- Background Music (HTML5 Audio — no CORS, works on file://) -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="Sofia The First Main Title Theme (Feat. Sofia).mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Falling Rose Petals & Sparkles Canvas -->
+  <canvas id="ambient-canvas"></canvas>
+
+  <!-- Ambient Light/Glow cursor -->
+  <div id="magic-cursor"></div>
+
+  <!-- Sticky Symmetrical Header Navigation -->
+  <nav class="sticky-nav">
+    <div class="nav-brand">NGUYỄN BẢO MINH</div>
+    <div class="nav-links-container">
+      <div class="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#education-work" class="nav-link">Education & Work</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#hobbies" class="nav-link">Hobbies</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Theme">
+        <i class="fa-solid fa-moon" id="theme-icon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="portfolio-container">
+    
+    <!-- Hero Header (Symmetrical & Centered) -->
+    <header class="hero-section" id="home">
+      <!-- Hero Vinyl Disc (spins with music) -->
+      <div class="hero-vinyl-container" id="hero-vinyl-container">
+        <div class="hero-vinyl-disc" id="hero-vinyl">
+          <div class="hero-vinyl-groove groove-1"></div>
+          <div class="hero-vinyl-groove groove-2"></div>
+          <div class="hero-vinyl-groove groove-3"></div>
+          <div class="hero-vinyl-groove groove-4"></div>
+          <div class="hero-vinyl-label">
+            <div class="hero-vinyl-hole"></div>
+            <i class="fa-solid fa-music music-note-decor"></i>
+          </div>
+        </div>
+        <div class="hero-vinyl-shadow"></div>
+      </div>
+      <h1 class="hero-name">NGUYỄN BẢO MINH</h1>
+      <p class="hero-tagline">
+        <span class="tag-item"><i class="fa-solid fa-graduation-cap"></i> Foreign Trade University</span>
+        <span class="tag-divider">|</span>
+        <span class="tag-item"><i class="fa-solid fa-earth-americas"></i> International Economics</span>
+      </p>
+      
+      <!-- Symmetrical Contact Bar -->
+      <div class="contact-bar">
+        <a href="tel:0356127868" class="contact-item" id="contact-phone">
+          <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+          <span class="contact-text">0356127868</span>
+        </a>
+        <a href="mailto:minhnb13.gec@gmail.com" class="contact-item" id="contact-email">
+          <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+          <span class="contact-text">minhnb13.gec@gmail.com</span>
+        </a>
+      </div>
+
+      <!-- Scroll to watch more indicator -->
+      <div class="scroll-more-container" id="scroll-trigger">
+        <span class="scroll-text">Scroll to watch more</span>
+        <div class="chevron-bounce">
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="main-content">
+      
+      <!-- Symmetrical Grid for Education and Work -->
+      <section class="grid-two-columns" id="education-work">
+        
+        <!-- Education Card (Left Column) -->
+        <div class="glass-card education-card scroll-reveal">
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-university"></i></div>
+            <h2>EDUCATION</h2>
+          </div>
+          <div class="card-body">
+            <div class="education-item">
+              <span class="edu-year">Present</span>
+              <h3>Foreign Trade University</h3>
+              <p class="edu-major">Second-year Student majoring in International Economics</p>
+              <span class="badge">High-Quality Program</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Work Experience Card (Right Column) -->
+        <div class="glass-card work-card scroll-reveal">
+          <div class="card-header">
+            <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <h2>MY WORK</h2>
+          </div>
+          <div class="card-body">
+            <ul class="work-list">
+              <li>
+                <div class="work-bullet"></div>
+                <div class="work-info">
+                  <h3>Teaching Assistant</h3>
+                  <p>Guiding students and assisting in class management</p>
+                </div>
+              </li>
+              <li>
+                <div class="work-bullet"></div>
+                <div class="work-info">
+                  <h3>English Tutor</h3>
+                  <p>Developing personalized curriculum and tutoring students</p>
+                </div>
+              </li>
+              <li>
+                <div class="work-bullet"></div>
+                <div class="work-info">
+                  <h3>Member of Human Resources Department</h3>
+                  <p>Global Economic Club (GEC)</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Symmetrical Projects Section (2x2 Grid) -->
+      <section class="projects-section scroll-reveal" id="projects">
+        <div class="section-title-container">
+          <div class="line"></div>
+          <h2 class="section-title"><i class="fa-solid fa-folder-open"></i> MY PROJECTS</h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="G'Talk.JPG" alt="G'Talk 2025" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="project-details">
+              <h3>G'Talk 2025</h3>
+              <p class="project-desc">A premium talk show project organized by Global Economic Club.</p>
+              <div class="project-tags">
+                <span>Talkshow</span>
+                <span>Events</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="G'Contest.JPG" alt="G'Contest 2025" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="project-details">
+              <h3>G'Contest 2025</h3>
+              <p class="project-desc">Academic contest focusing on economic challenges and business case studies.</p>
+              <div class="project-tags">
+                <span>Contest</span>
+                <span>Economics</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="training camp.JPG" alt="Training Camp 2025" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="project-details">
+              <h3>Training Camp 2025</h3>
+              <p class="project-desc">Intensive internal training program to develop team management and core skills.</p>
+              <div class="project-tags">
+                <span>Training</span>
+                <span>Soft Skills</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img src="GEC's 12th Birthday.JPG" alt="GEC's 12th Birthday - MEMORIA" class="project-img" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="project-details">
+              <h3>GEC's 12th Birthday - MEMORIA</h3>
+              <p class="project-desc">An anniversary celebration event looking back at the 12-year journey of Global Economic Club.</p>
+              <div class="project-tags">
+                <span>Anniversary</span>
+                <span>Celebration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Symmetrical Hobbies Section (3x2 Symmetrical Grid - 5 hobbies + 1 Interactive Quote Card) -->
+      <section class="hobbies-section scroll-reveal" id="hobbies">
+        <div class="section-title-container">
+          <div class="line"></div>
+          <h2 class="section-title"><i class="fa-solid fa-heart"></i> MY HOBBIES</h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="hobbies-grid">
+          <!-- Hobby 1 -->
+          <div class="hobby-card">
+            <div class="hobby-img-wrapper">
+              <img src="photograph.jpg" alt="Photograph" class="hobby-img" loading="lazy">
+            </div>
+            <div class="hobby-info">
+              <h3>Photograph</h3>
+              <p>Capturing beautiful moments of life through the lens.</p>
+            </div>
+          </div>
+
+          <!-- Hobby 2 -->
+          <div class="hobby-card">
+            <div class="hobby-img-wrapper">
+              <img src="reading book.jpg" alt="Reading Book" class="hobby-img" loading="lazy">
+            </div>
+            <div class="hobby-info">
+              <h3>Reading Book</h3>
+              <p>Expanding horizons and obtaining wisdom from pages.</p>
+            </div>
+          </div>
+
+          <!-- Hobby 3 -->
+          <div class="hobby-card">
+            <div class="hobby-img-wrapper">
+              <img src="travelling.jpg" alt="Travelling" class="hobby-img" loading="lazy">
+            </div>
+            <div class="hobby-info">
+              <h3>Travelling</h3>
+              <p>Exploring new landscapes, cultures, and self-discovery.</p>
+            </div>
+          </div>
+
+          <!-- Hobby 4 -->
+          <div class="hobby-card">
+            <div class="hobby-img-wrapper">
+              <img src="watching movies.PNG" alt="Watching Movies" class="hobby-img" loading="lazy">
+            </div>
+            <div class="hobby-info">
+              <h3>Watching Movies</h3>
+              <p>Immersing in cinema narratives and emotional journeys.</p>
+            </div>
+          </div>
+
+          <!-- Hobby 5 -->
+          <div class="hobby-card">
+            <div class="hobby-img-wrapper">
+              <img src="taking care of the cat.JPG" alt="Taking care of the cat" class="hobby-img" loading="lazy">
+            </div>
+            <div class="hobby-info">
+              <h3>Taking Care of Cat</h3>
+              <p>Nurturing and sharing cozy moments with my feline companion.</p>
+            </div>
+          </div>
+
+          <!-- Symmetrical Completion Card (Interactive Quote card matching the aesthetic) -->
+          <div class="hobby-card quote-card">
+            <div class="quote-content">
+              <i class="fa-solid fa-quote-left quote-icon"></i>
+              <p class="quote-text">"Look at the roses, they express the fragrance of quietness."</p>
+              <span class="quote-author">— Rumi</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Symmetrical Contact Section (Detailed + Letter Form) -->
+      <section class="contact-section scroll-reveal" id="contact">
+        <div class="section-title-container">
+          <div class="line"></div>
+          <h2 class="section-title"><i class="fa-solid fa-envelope-open-text"></i> CONTACT ME</h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Detail Cards (Left) -->
+          <div class="contact-details glass-card">
+            <div class="card-header">
+              <div class="card-icon"><i class="fa-solid fa-address-book"></i></div>
+              <h2>GET IN TOUCH</h2>
+            </div>
+            <p class="contact-intro-text">
+              I'm always open to discussing new opportunities, creative ideas, or partnerships. Drop me a line or send me a letter!
+            </p>
+            <div class="detailed-info-list">
+              <div class="detailed-info-item">
+                <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="info-content">
+                  <span class="info-label">Phone</span>
+                  <a href="tel:0356127868" class="info-value">0356127868</a>
+                </div>
+              </div>
+              <div class="detailed-info-item">
+                <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="info-content">
+                  <span class="info-label">Email</span>
+                  <a href="mailto:minhnb13.gec@gmail.com" class="info-value">minhnb13.gec@gmail.com</a>
+                </div>
+              </div>
+              <div class="detailed-info-item">
+                <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="info-content">
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Hanoi, Vietnam</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Letter Form (Right) -->
+          <div class="letter-envelope glass-card">
+            <div class="letter-paper">
+              <div class="letter-header">
+                <div class="letter-title"><i class="fa-solid fa-feather-pointed"></i> Send a Letter</div>
+                <div class="letter-stamp"><i class="fa-solid fa-rose"></i></div>
+              </div>
+              <form class="letter-form" id="contact-letter-form">
+                <div class="form-group">
+                  <label for="form-name" class="letter-label">What is your name?</label>
+                  <input type="text" id="form-name" class="letter-input" placeholder="Your name goes here..." required>
+                </div>
+                <div class="form-group">
+                  <label for="form-email" class="letter-label">Your email?</label>
+                  <input type="email" id="form-email" class="letter-input" placeholder="Your email goes here..." required>
+                </div>
+                <div class="form-group">
+                  <label for="form-story" class="letter-label">Your story?</label>
+                  <textarea id="form-story" class="letter-textarea" rows="4" placeholder="Tell me your story or messages..." required></textarea>
+                </div>
+                <div class="letter-footer">
+                  <button type="submit" class="send-letter-btn">
+                    <span>Send Mail</span> <i class="fa-solid fa-paper-plane"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer / Bottom Contact Info -->
+    <footer class="portfolio-footer scroll-reveal">
+      <div class="footer-divider">
+        <i class="fa-solid fa-rose"></i>
+      </div>
+      <p class="copyright">&copy; 2026 Nguyễn Bảo Minh. All Rights Reserved.</p>
+      <p class="made-with">Designed with <i class="fa-solid fa-heart rose-heart"></i> &amp; Rose Theme</p>
+    </footer>
+
+  </div>
+
+  <!-- Premium Floating Audio Player Widget -->
+  <div class="audio-player-widget" id="audio-widget">
+    <div class="album-art-container">
+      <div class="vinyl-disc" id="vinyl-disc">
+        <div class="vinyl-center"></div>
+      </div>
+      <div class="music-bars" id="music-bars">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+    
+    <div class="track-details">
+      <span class="track-title">Sofia the First</span>
+      <span class="track-artist">Royal Magic Theme</span>
+    </div>
+    
+    <div class="player-controls">
+      <button class="control-btn" id="play-pause-btn" aria-label="Play or Pause">
+        <i class="fa-solid fa-play" id="play-icon"></i>
+      </button>
+      <div class="volume-container">
+        <i class="fa-solid fa-volume-high volume-icon" id="mute-btn"></i>
+        <input type="range" class="volume-slider" id="volume-slider" min="0" max="100" value="50">
+      </div>
+    </div>
+
+    <!-- Alert / Autoplay notice -->
+    <div class="autoplay-tip" id="autoplay-tip">
+      <p>Click here to play background music! <i class="fa-solid fa-music"></i></p>
+    </div>
+  </div>
+
+  <!-- Image Lightbox Modal for Projects/Hobbies -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <span class="close-lightbox" id="close-lightbox">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="Enlarged view">
+    <div id="lightbox-caption"></div>
+  </div>
+
+  <!-- Script tags -->
+  <script src="script.js"></script>
+</body>
+</html>
